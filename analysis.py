@@ -128,3 +128,4 @@ if __name__ == "__main__":
     main()
 
 # Cleaning note: dropna used where missingness is small; fillna for imputed features.
+# NumPy note: pandas std uses ddof=1 by default while numpy std uses ddof=0.
