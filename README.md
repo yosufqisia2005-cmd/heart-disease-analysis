@@ -63,3 +63,5 @@ The project history includes incremental commits and a merged `numpy-analysis` b
 
 ## Findings
 Analysis covers 303 records and 14 features. Limitation: small single-center dataset.
+
+Run: python analysis.py
