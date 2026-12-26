@@ -126,3 +126,5 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+# Cleaning note: dropna used where missingness is small; fillna for imputed features.
