@@ -60,3 +60,6 @@ The `numpy-analysis` branch adds NumPy array statistics, threshold selection wit
 ## Git workflow
 
 The project history includes incremental commits and a merged `numpy-analysis` branch. Run `git status` and `git diff` before committing changes.
+
+## Findings
+Analysis covers 303 records and 14 features. Limitation: small single-center dataset.
